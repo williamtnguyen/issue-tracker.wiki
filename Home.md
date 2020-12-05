@@ -1,1 +1,1 @@
-Welcome to the issue-tracker wiki!
+* [Diagrams](https://github.com/williamtnguyen/issue-tracker/wiki/Diagrams)
